@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VELVORA | Luxury Perfumes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR (Flexbox) -->
+<nav class="navbar">
+    <div class="logo">VELVORA</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <h1>Experience Pure Luxury</h1>
+    <p>Exclusive handcrafted fragrances</p>
+    <a href="#collection" class="btn">Shop Now</a>
+</section>
+
+<!-- MAIN LAYOUT (Flex Container) -->
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h3>Categories</h3>
+        <ul>
+            <li><a href="#floral">Floral</a></li>
+            <li><a href="#woody">Woody</a></li>
+            <li><a href="#fresh">Fresh</a></li>
+            <li><a href="#men">Male</a></li>
+            <li><a href="#female">Female</a></li>
+
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <section class="collection" id="collection">
+
+        <h2>Our Collection</h2>
+
+        <!-- GRID CONTAINER -->
+        <div class="perfume-grid">
+
+            <!-- CARD 1 -->
+            <div class="card" id="floral">
+                <img src="rose exilir.webp" alt="">
+                <h4>Rose Elixir</h4> 
+                <p>Rose • Vanilla • Amber</p>
+                <span>$180</span>
+                <a href="#cart" class="btn">Add to Cart</a>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card" id="woody">
+                <img src="royal oud.avif" alt="">
+                <h4>Royal Oud</h4>
+                <p>Oud • Musk • Sandalwood</p>
+                <span>$250</span>
+                <a href="#cart" class="btn">Add to Cart</a>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card" id="fresh">
+                <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569" alt="">
+                <h4>Ocean Mist</h4>
+                <p>Citrus • Mint • Lavender</p>
+                <span>$150</span>
+                <a href="#cart" class="btn">Add to Cart</a>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="card">
+                <img src="goldennoir.jpg" alt="">
+                <h4>Golden Noir</h4>
+                <p>Patchouli • Spices • Vanilla</p>
+                <span>$220</span>
+                <a href="#cart" class="btn">Add to Cart</a>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="card">
+                <img src="midnight velvet.jpg" alt="">
+                <h4>Midnight Velvet</h4>
+                <p>Black Orchid • Cocoa • Tonka Bean</p>
+                <span>$230</span>
+                <a href="#cart" class="btn">Add to Cart</a>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539" alt="">
+                <h4>Crystal Bloom</h4>
+                <p>Peony • Jasmine • Musk</p>
+                <span>$190</span>
+                <a href="#cart" class="btn">Add to Cart</a>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+<!-- CART -->
+<section class="cart" id="cart">
+    <h2>Your Cart</h2>
+    <p>Products added will appear here.</p>
+    <br>
+    <a href="#contact" class="btn">Proceed to Checkout</a>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 VELVORA | sanchit@velvora.com | +91 8767X XXXXX
+</footer>
+
+</body>
+</html>
